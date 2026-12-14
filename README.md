@@ -12,18 +12,26 @@ I build **underwater vision** models that preserve fine texture and **multimodal
 
 ## 🎓 Education
 
-<table>
+<table align="center">
   <tr>
-    <td align="center" width="90"><a href="https://www.tsinghua.edu.cn/en/"><img src="assets/tsinghua.png" width="62" alt="清华大学"></a></td>
-    <td><strong>Tsinghua University</strong> · <a href="https://www.sigs.tsinghua.edu.cn/en/">Shenzhen International Graduate School</a><br><strong>Incoming PhD Student · September 2027</strong><br>Information and Communication Engineering · Prof. Ahmed Elazab</td>
-  </tr>
-  <tr>
-    <td align="center" width="90"><a href="https://www.hainanu.edu.cn/"><img src="assets/hainan.jpg" width="60" alt="海南大学"></a></td>
-    <td><strong>Hainan University</strong> · 2024–2027 (expected)<br>M.Eng. in Mechanical Engineering (Robotics)<br>Advisors · <a href="https://smbf.hainanu.edu.cn/info/1109/7934.htm">Prof. Zhi Zhou</a> and <a href="https://huzhuhua.github.io/">Prof. Zhuhua Hu</a></td>
-  </tr>
-  <tr>
-    <td align="center" width="90"><a href="https://www.hait.edu.cn/"><img src="assets/henan.png" width="62" alt="河南工学院"></a></td>
-    <td><strong>Henan Institute of Technology</strong> · 2020–2024<br>B.Eng. in Mechanical Design and Automation · Ranked 2nd of 35</td>
+    <td align="center" valign="top" width="340">
+      <a href="https://www.sigs.tsinghua.edu.cn/en/"><img src="assets/tsinghua.png" height="76" alt="清华大学校徽"></a><br>
+      <a href="https://www.sigs.tsinghua.edu.cn/en/"><strong>Tsinghua University</strong></a><br>
+      Incoming PhD Student<br>
+      <strong>2027</strong>
+    </td>
+    <td align="center" valign="top" width="340">
+      <a href="https://www.hainanu.edu.cn/"><img src="assets/hainan.svg" height="76" alt="海南大学校徽"></a><br>
+      <a href="https://www.hainanu.edu.cn/"><strong>Hainan University</strong></a><br>
+      M.Eng. Student<br>
+      <strong>2024–2027</strong>
+    </td>
+    <td align="center" valign="top" width="340">
+      <a href="https://www.hait.edu.cn/"><img src="assets/henan.png" height="76" alt="河南工学院校徽"></a><br>
+      <a href="https://www.hait.edu.cn/"><strong>Henan Institute of Technology</strong></a><br>
+      B.Eng. Graduate<br>
+      <strong>2020–2024</strong>
+    </td>
   </tr>
 </table>
 
