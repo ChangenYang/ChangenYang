@@ -15,21 +15,21 @@ I build **underwater vision** models that preserve fine texture and **multimodal
 <table align="center">
   <tr>
     <td align="center" valign="top" width="340">
-      <a href="https://www.sigs.tsinghua.edu.cn/en/"><img src="assets/tsinghua.png" height="76" alt="清华大学校徽"></a><br>
-      <a href="https://www.sigs.tsinghua.edu.cn/en/"><strong>Tsinghua University</strong></a><br>
-      Incoming PhD Student<br>
+      <a href="https://www.sigs.tsinghua.edu.cn/en/"><img src="assets/tsinghua.png" height="64" alt="清华大学校徽"></a><br>
+      <a href="https://www.sigs.tsinghua.edu.cn/en/"><strong>Tsinghua Uni&shy;versity</strong></a><br>
+      In&shy;coming PhD Student<br>
       <strong>2027</strong>
     </td>
     <td align="center" valign="top" width="340">
-      <a href="https://www.hainanu.edu.cn/"><img src="assets/hainan.svg" height="76" alt="海南大学校徽"></a><br>
-      <a href="https://www.hainanu.edu.cn/"><strong>Hainan University</strong></a><br>
+      <a href="https://www.hainanu.edu.cn/"><img src="assets/hainan.svg" height="64" alt="海南大学校徽"></a><br>
+      <a href="https://www.hainanu.edu.cn/"><strong>Hainan Uni&shy;versity</strong></a><br>
       M.Eng. Student<br>
       <strong>2024–2027</strong>
     </td>
     <td align="center" valign="top" width="340">
-      <a href="https://www.hait.edu.cn/"><img src="assets/henan.png" height="76" alt="河南工学院校徽"></a><br>
-      <a href="https://www.hait.edu.cn/"><strong>Henan Institute of Technology</strong></a><br>
-      B.Eng. Graduate<br>
+      <a href="https://www.hait.edu.cn/"><img src="assets/henan.png" height="64" alt="河南工学院校徽"></a><br>
+      <a href="https://www.hait.edu.cn/"><strong>Henan Insti&shy;tute of Tech&shy;nology</strong></a><br>
+      B.Eng. Grad&shy;uate<br>
       <strong>2020–2024</strong>
     </td>
   </tr>
